@@ -3,7 +3,6 @@ layout: note
 title: "Agentic Coding — the Enterprise Engineer's Patient Leaflet"
 description: "What breaks when coding agents meet enterprise software delivery."
 date: 2026-05-02
-status: draft
 ---
 
 This is a working catalog of pain points an engineer encounters when using AI coding agents on real B2B software. It focuses on the professional delivery workflow — directing, observing, verifying, and preserving agent work — not on code quality in isolation.

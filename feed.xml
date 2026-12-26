@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://plaskowski.github.io/</id>
   <title>Piotr Laskowski</title>
-  <updated>2026-05-07T12:00:00Z</updated>
+  <updated>2026-12-26T13:30:27Z</updated>
   <subtitle>A quiet outlet for nagging thoughts about software engineering.</subtitle>
   <author>
     <name>Piotr Laskowski</name>
@@ -12,9 +12,9 @@
 
   <entry>
     <id>https://plaskowski.github.io/notes/agentic-coding-pains-catalog/</id>
-    <title>[DRAFT] Agentic Coding — the Enterprise Engineer's Patient Leaflet</title>
+    <title>Agentic Coding — the Enterprise Engineer's Patient Leaflet</title>
     <published>2026-05-02T00:00:00Z</published>
-    <updated>2026-05-07T12:00:00Z</updated>
+    <updated>2026-12-26T13:30:27Z</updated>
     <link href="https://plaskowski.github.io/notes/agentic-coding-pains-catalog/" rel="alternate" type="text/html"/>
     <summary>What breaks when coding agents meet enterprise software delivery.</summary>
   </entry>
