@@ -164,6 +164,18 @@ main {
   margin-top: 2.5rem;
 }
 .essay-body p { margin: 0 0 1.25rem; }
+.ai-disclosure, .folded-note {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0 0 1.5rem;
+  padding: 0.4rem 0.75rem;
+}
+.ai-disclosure summary, .folded-note summary { cursor: pointer; }
+.ai-disclosure summary:focus-visible, .folded-note summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.essay-body .ai-disclosure p, .essay-body .folded-note p { margin: 0.5rem 0 0; }
 
 /* ── Table of contents ── */
 #markdown-toc-label {
