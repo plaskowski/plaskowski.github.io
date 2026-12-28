@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://plaskowski.github.io/</id>
   <title>Piotr Laskowski</title>
-  <updated>2026-12-26T13:40:18Z</updated>
+  <updated>2026-12-28T19:18:57Z</updated>
   <subtitle>A quiet outlet for nagging thoughts about software engineering.</subtitle>
   <author>
     <name>Piotr Laskowski</name>
@@ -14,7 +14,7 @@
     <id>https://plaskowski.github.io/essays/why-i-built-my-own-ade/</id>
     <title>[DRAFT] Fully Tailored ADE — the why</title>
     <published>2026-12-27T00:00:00Z</published>
-    <updated>2026-12-26T13:40:18Z</updated>
+    <updated>2026-12-28T19:18:57Z</updated>
     <link href="https://plaskowski.github.io/essays/why-i-built-my-own-ade/" rel="alternate" type="text/html"/>
     <summary>The friction points that led me to build an ADE tailored to how I work with agents.</summary>
   </entry>

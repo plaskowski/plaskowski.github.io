@@ -14,6 +14,7 @@ status: draft
 Agents make coding almost instant, making human attention and cognitive capacity scarce resources. The environment we use to drive agents should help us make the best use of those resources. But today’s ADE landscape has several shortcomings:
 
 - Off-the-shelf ADEs target broad needs, creating daily quality-of-life friction for individual preferences.
+- Existing ADEs rely on batch-like chat turns and mostly textual output, leaving me disengaged and overwhelmed.
 - Open-source alternatives are feature bloated and introduce security risks.
 - The ADEs I examined organize work around individual GitHub projects, while my assignments often span multiple subsystems of a SaaS product.
 - In an enterprise setting, security and procurement requirements prevent you from using just any ADE.
